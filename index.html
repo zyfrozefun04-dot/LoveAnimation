@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Love Letter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Nebula backgrounds -->
+    <div class="nebula"></div>
+    <div class="nebula"></div>
+    <div class="nebula"></div>
+
+    <!-- Stars container -->
+    <div class="stars-container" id="starsContainer"></div>
+
+    <!-- Explosion particle canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Solar System -->
+    <div class="solar-system" id="solarSystem">
+        <!-- Sun -->
+        <div class="sun" id="sunElement">
+            <div class="sun-inner-text">You Are<br>My Sun</div>
+        </div>
+
+        <!-- Orbit rings -->
+        <div class="orbit-ring" style="width: 32%; height: 32%;"></div>
+        <div class="orbit-ring" style="width: 52%; height: 52%;"></div>
+        <div class="orbit-ring" style="width: 72%; height: 72%;"></div>
+
+        <!-- Planets will be injected by JS -->
+    </div>
+
+    <!-- Sweet popup -->
+    <div class="sweet-popup" id="sweetPopup"></div>
+
+    <!-- Instruction -->
+    <div class="instruction" id="instruction">✨ Click anywhere to begin... ✨</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
